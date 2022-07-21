@@ -38,7 +38,7 @@ export const PrimaryButton = () => {
 ## Semantic for naming interfaces
 
 ```js
-// props intereface should have name Props
+// props intereface should be named Props
 interface Props {
   children: string;
 }
