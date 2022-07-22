@@ -1,4 +1,4 @@
-## Using example:
+## Using example
 
 ```js
 <PrimaryButton type="button" color="primary" size="normal">
@@ -6,7 +6,7 @@
 </PrimaryButton>
 ```
 
-## Props:
+## Props
 
 `children:`
 * string
